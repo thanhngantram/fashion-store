@@ -1,0 +1,116 @@
+@charset "UTF-8";
+/* CSS Document */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+	
+	font-family: "Inter", sans-serif; font-size:16px; color:#666666; margin: 0
+}
+
+header{
+width: 100%; height: 60px; background-color: #E1E1E1; border-bottom: 1px solid darkred
+	
+}
+	
+.menu{
+	padding-top: 20px
+	
+}
+
+.menu ul{
+	margin: 0; padding: 0; display: flex; list-style: none
+	
+}
+.menu ul li a{
+	padding: 10px 20px; text-decoration: none; color:#5A5A5A; font-size: 17px; font-weight:600;border-radius: 20px
+	
+}
+
+.menu ul li a:hover{
+	background-color: darkred; color: white
+	
+}
+
+/*phan slider*/
+#slide .owl-dots{ position:absolute; bottom: 10px; left:45%;}
+
+#slide .owl-dots .owl-dot span {
+
+      width: 12px;
+
+      height: 12px; 	
+
+}
+
+#slide .owl-nav { position:absolute; left:0px; top:40%; width:100%; }
+
+#slide .owl-nav [class*='owl-'] {
+
+	font-size:50px; /*background:rgba(255,255,255,.5);border:1px solid #fff; */ color: white
+
+}
+
+
+
+#slide .owl-nav .owl-next{ position:absolute; right:5%;}
+
+#slide .owl-nav .owl-prev{ position:absolute; left:5%;}
+
+#slide .owl-nav [class*='owl-']:hover {
+
+      background:none;border: none;
+
+      color:black;
+
+      text-decoration: none; }
+aside{
+	min-height: 400px
+	}
+main{
+	min-height: 400px;
+}
+.textdo{
+	color: darkred
+}
+aside ul {
+	margin: 0px; padding: 0px; list-style: none; display: flex; flex-direction: column
+	}
+aside ul li{
+	border-bottom: 1px solid gray
+}
+
+aside ul li a{
+	display: block; padding: 10px; text-decoration: none; color: #666666
+}
+aside ul li a:hover{
+	background-color: darkred; color: white
+}
+footer{
+	width: 100%; min-height: 200px; background-color: lightgray
+}
+.bg-xanh{
+	background-color: #B1D0F6; min-width: 200px
+}
+footer ul{
+	list-style: none; margin: 0px; padding: 0px; display: flex; flex-direction: column
+}
+footer a{
+	color: #2132F0
+}
+
+footer ul li a{
+	display: block; padding: 10px; text-decoration: none; color: #666666
+}
+footer ul li a:hover {
+	color: black
+}
+.text-den{
+	color: black
+}
